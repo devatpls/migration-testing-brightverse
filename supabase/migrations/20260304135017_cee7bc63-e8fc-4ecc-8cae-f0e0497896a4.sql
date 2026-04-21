@@ -1,0 +1,1 @@
+ALTER TABLE public.tournaments ADD COLUMN platform text NOT NULL DEFAULT 'PlayStation';

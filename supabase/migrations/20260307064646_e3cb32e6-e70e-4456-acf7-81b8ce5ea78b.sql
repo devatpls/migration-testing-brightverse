@@ -1,0 +1,1 @@
+ALTER TYPE tournament_status ADD VALUE 'archived';

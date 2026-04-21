@@ -1,0 +1,16 @@
+project_id = "jdhzdcfudsjhwbrhhfbk"
+
+[functions.auth-email-hook]
+verify_jwt = false
+
+[functions.get-user-emails]
+verify_jwt = false
+
+[functions.send-email]
+verify_jwt = false
+
+[functions.stripe-tournament-webhook]
+verify_jwt = false
+
+[functions.send-magic-link]
+verify_jwt = false

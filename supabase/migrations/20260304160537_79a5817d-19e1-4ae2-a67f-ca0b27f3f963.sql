@@ -1,0 +1,1 @@
+ALTER TABLE public.participants ADD COLUMN in_game_username text;
